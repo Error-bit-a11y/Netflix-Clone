@@ -1,0 +1,812 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #030303;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.p2 {
+    margin-left: 20px;
+}
+
+
+.slider {
+    width: 950px;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.section-title {
+    height: 35px;
+    color: #fff9f9;
+    font-weight: bolder;
+    font-size: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 49px;
+}
+
+.cont2 {
+
+    margin-left: 16vw;
+    margin-right: 14vw;
+    overflow: hidden;
+    border: 2px solid rgb(0, 0, 0);
+    height: 400px;
+    width: 80vw;
+}
+
+.boxi1 {
+    height: 400px;
+    width: 100vw;
+    display: flex;
+    gap: 2px;
+    margin-left: 30px;
+}
+
+.boxi2 {
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    border-radius: 18px;
+    height: 300px;
+    width: 250px;
+    margin-top: 7px;
+    margin-left: 9px;
+    display: flex;
+
+    gap: 10px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.beta {
+    margin-left: 168px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.h1 {
+    box-sizing: border-box;
+
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: -60px;
+    padding: 15px;
+    margin-left: 8px;
+}
+
+#emi {
+    padding: 14px;
+    height: 50px;
+    width: 500px;
+    color: #fffdfd;
+
+    background-color: #201f1f;
+    display: flex;
+    justify-content: center;
+    border: 1px solid rgb(138, 133, 133);
+    border-radius: 5px;
+}
+
+.end {
+    height: 300px;
+    width: 900px;
+    margin-left: 530px;
+    margin-top: 25px;
+}
+
+.ending {
+    height: 200px;
+    width: 500px;
+    margin-left: -50px;
+
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.qwe {
+    color: rgb(121, 119, 119);
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.z {
+    color: rgb(121, 119, 119);
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#enpic {
+    color: #fff;
+    background-color: #000;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#call {
+    color: white;
+    margin-left: 120px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer {
+    background: #000;
+    padding: 40px 48px;
+}
+
+.footer-question {
+    color: #b3b3b3;
+    font-size: 15px;
+    margin: 0 0 30px;
+}
+
+.footer-question a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-auto-flow: column;
+    /* fill down each column first */
+    grid-template-rows: repeat(3, auto);
+    /* 4 rows per column */
+    grid-template-columns: repeat(3, minmax(10px, auto));
+    column-gap: 24px;
+    row-gap: 14px;
+    justify-items: start;
+}
+
+.footer-links a {
+    color: #b3b3b3;
+    text-decoration: underline;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+@media (max-width: 700px) {
+    .footer-links {
+        grid-template-rows: repeat(8, auto);
+        grid-template-columns: repeat(2, minmax(140px, auto));
+    }
+}
+
+.list {
+    margin-top: 50px;
+    margin-left: -50px;
+}
+
+.p {
+    box-sizing: border-box;
+    --wct--local-design--Text-TextFontFamily: unset;
+    --wct--local-design--Text-TextFontSize: 1.5rem;
+    --wct--local-design--Text-TextFontWeight: 500;
+    margin-left: 10px;
+}
+
+.h12 {
+
+    box-sizing: border-box;
+
+    font-weight: bold;
+    font-size: 20px;
+    padding: 15px;
+    margin-top: -30px;
+    margin-left: 6px;
+
+}
+
+.h13 {
+
+    box-sizing: border-box;
+
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: -40px;
+    padding: 15px;
+    margin-left: 11px;
+
+}
+
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+.card img:hover {
+    /* width: 100%; */
+    /* height: 100%; */
+    border-radius: 8px;
+    display: block;
+    transform: scale(1.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.linwa {
+    gap: 10px;
+    height: 500px;
+    width: 1030px;
+    margin-left: 315px;
+    border: 2px solid rgb(6, 6, 6);
+}
+
+.faq {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 26px;
+    color: #ffffff;
+}
+
+.box3 {
+    width: 1030px;
+    height: 70px;
+
+}
+
+.dabba {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+
+}
+
+.box3 {
+    font-size: 23px;
+    color: rgb(234, 232, 232);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    background-color: #323131;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.box3:hover {
+    background-color: rgb(61, 61, 59);
+}
+
+.box3::-webkit-details-marker {
+    display: none;
+    /* Removes default arrow in Chrome/Safari */
+}
+
+.box32 {
+    margin: 10px;
+    padding: 10px;
+    order: 1;
+}
+
+.plus {
+    order: 2;
+    margin-left: auto;
+    background: none;
+    border: none;
+    font-size: 50px;
+    cursor: pointer;
+    font-weight: lighter;
+    color: #fff;
+}
+
+.rtw {
+    margin-top: 60px;
+    margin-left: 315px;
+    border: 2px solid rgb(0, 0, 0);
+    height: 120px;
+    width: 1030px;
+}
+
+.rtw2 {
+    margin-left: 270px;
+    font-size: 15px;
+    color: #f2efef;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dabbi {
+    height: 80px;
+    width: 800px;
+    border: 2px solid rgb(0, 0, 0);
+    margin-left: 145px;
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+
+}
+
+.chti {
+    margin-top: 15px;
+    margin-left: 10px;
+    color: #b3b3b3;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.gts {
+    border: none;
+    color: white;
+    width: 180px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: red;
+    font-size: 20px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+
+
+
+
+
+.card {
+    transition: margin-right 2s, color 1s;
+    cursor: pointer;
+    width: 300px;
+    height: 340px;
+    position: relative;
+    flex: 0 0 180px;
+    scroll-snap-align: start;
+    border-radius: 8px;
+    overflow: visible;
+    padding: 20px 4px;
+}
+
+.image {
+    border-radius: 10px;
+}
+
+.number {
+    font-weight: 200;
+    position: absolute;
+    font-family: sans-serif;
+    font-size: 100px;
+    color: rgb(0, 0, 0);
+    bottom: 40px;
+    left: -3px;
+    -webkit-text-stroke: 1px rgb(225, 213, 213);
+}
+
+
+
+
+
+.box1 {
+    width: 100%;
+    height: 98vh;
+    overflow: hidden;
+}
+
+.cont {
+    /* background-color: #030303; */
+
+    margin-top:2%;
+    height: 290px;
+    max-width: 2000px;
+    margin-left: 350px;
+    margin-right: 15vw;
+    margin-bottom: 100px;
+}
+
+.sect {
+    color: #fff9f9;
+    margin-left: -20px;
+    font-weight: bolder;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 5px;
+
+}
+
+.bg {
+    width: 100%;
+    height: 110%;
+    object-fit: cover;
+    filter: url("/shared-assets/images/examples/shadow.svg#element-id");
+    opacity: 0.2;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+
+    z-index: 003;
+    /* Keeps the overlay above the background image */
+}
+
+/* 1. Create a navigation bar container */
+.nav-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 150px;
+    /* Aligns with your original logo placement */
+    display: flex;
+    justify-content: space-between;
+    /* Pushes logo to left, dropdown to right */
+    align-items: center;
+    z-index: 100;
+    /* Ensures controls sit completely on top of the overlay */
+    gap: 0;
+}
+
+.netflix-logo {
+    width: 160px;
+    height: auto;
+}
+
+.netwa {
+    margin-left: 120px;
+}
+
+.ak {
+    z-index: 1;
+    color: #fff9f9;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 200px;
+    gap: 10px;
+}
+
+.ak h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    margin-left: -10px;
+    margin-top: 250px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.ak h2 {
+    font-size: 20px;
+    font-weight: 100px;
+    margin-bottom: 20px;
+    margin-left: 90px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.ak p {
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 50px;
+    margin-left: 20px;
+    /* margin-right: px; */
+
+
+}
+
+.lik {
+    display: flex;
+    justify-content: center;
+    justify-content: center;
+    flex-direction: row;
+    position: absolute;
+    top: 50%;
+    left: 850px;
+    transform: translate(-50%, -50%);
+    margin-top: 500px;
+    gap: 10px;
+    transform: translate(-50%, -50%);
+}
+
+.btnn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* vertical center */
+    gap: 8px;
+    height: 50px;
+    width: 130px;
+    background: rgba(251, 14, 14, 0.7);
+    /* transparent black */
+    border: 1px solid rgb(246, 33, 33);
+    color: white;
+    border-radius: 4px;
+}
+
+#Username {
+    display: flex;
+    justify-content: center;
+    padding-left: 20px;
+    width: 450px;
+    height: 50px;
+    background: rgba(22, 22, 22, 0.7);
+    /* transparent black */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    border-radius: 4px;
+
+}
+
+/* 2. Netflix-themed dropdown styling */
+#Ocupation {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-weight: 500;
+    outline: none;
+}
+
+.sign {
+    border: 2px solid rgb(228, 5, 5);
+    border-radius: 5px;
+    height: 30px;
+    width: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* vertical centering */
+    align-items: center;
+    text-decoration-line: none;
+    color: #ffffff;
+    background-color: rgb(254, 3, 3);
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.gapwaala {
+    display: flex;
+    gap: 20px;
+    margin-right: 100px;
+}
+
+.language-selection {
+    position: relative;
+    display: inline-block;
+}
+
+#language-picker {
+    background-color: rgba(0, 0, 0, 0.75);
+    /* Dark semi-transparent background */
+    color: #ffffff;
+    /* White text */
+    border: 1px solid #4f4f4f;
+    /* Subtle gray border */
+    padding: 0.5rem 1.5rem;
+    /* Padding for breathing room */
+    border-radius: 4px;
+    /* Slightly rounded corners */
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-weight: 500;
+    appearance: none;
+    /* Removes default browser styling */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* Optional: Add a subtle hover effect to match Netflix interactive elements */
+#language-picker:hover {
+    border-color: #b3b3b3;
+}
+
+.hi {
+    height: 100px;
+    width: 200px;
+    border: 2px solid red;
+}
+
+/* Optional: Add an arrow indicator using a wrapper pseudo-element if needed */
+.language-selection::after {
+    content: '▼';
+    font-size: 0.6rem;
+    color: #fff;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    /* Allows clicks to pass through to the select tag */
+}
+
+#Ocupation:hover {
+    border-color: #ffffff;
+}
+
+
+
+/* Style the dropdown options panel */
+#Ocupation option {
+    background-color: #141414;
+    color: #ffffff;
+}
+
+@media (max-width: 568px) {
+
+    /* Hero / nav section */
+    body{
+        margin-left: 40px;
+    }
+   
+
+    .ak {
+        position: static;
+        transform: none;
+        margin: 100px auto 20px;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .box1 {
+      display: flex;
+      flex-direction: column;
+    }
+    .bg{
+        width: 100%;
+    height: 110vh;
+    object-fit: cover;
+    filter: url(/shared-assets/images/examples/shadow.svg#element-id);
+    opacity: 0.2;
+    }
+
+    .ak h1 {
+        font-size: 2rem;
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    .ak h2 {
+        margin-left: 0;
+    }
+
+    .ak p {
+        margin-left: 0;
+    }
+
+    .lik {
+        position: static;
+        transform: none;
+        flex-direction: column;
+        align-items: center;
+        margin: 20px auto;
+        padding: 0 20px;
+    }
+
+    #Username {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .btnn {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* Trending row */
+    .cont {
+        margin-left: 20px;
+        margin-right: 20px;
+        height: auto;
+    }
+
+    .slider {
+        width: 100%;
+    }
+
+    /* "More reasons to join" cards */
+    .cont2 {
+        margin-left: 5vw;
+        margin-right: 5vw;
+        width: 90vw;
+        height: auto;
+    }
+
+    .boxi1 {
+        width: 100%;
+        margin-left: 0;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .boxi2 {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .beta {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* FAQ */
+    .linwa {
+        width: 100%;
+        margin-left: 0;
+        padding: 0 20px;
+        height: auto;
+    }
+
+    .box3,
+    .dabba {
+        width: 100%;
+    }
+
+    /* Bottom CTA */
+    .rtw {
+        width: 100%;
+        margin-left: 0;
+        padding: 0 20px;
+        height: auto;
+    }
+
+    .rtw2 {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .dabbi {
+        width: 100%;
+        margin-left: 0;
+        flex-direction: column;
+        height: auto;
+    }
+
+    #emi {
+        width: 100%;
+    }
+
+    .gts {
+        width: 100%;
+    }
+
+    /* Footer */
+    .end {
+        width: 100%;
+        margin-left: 0;
+        padding: 0 20px;
+        height: auto;
+    }
+
+    #call {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .list {
+        margin-left: 0;
+    }
+
+    .ending {
+        margin-left: 0;
+        width: 100%;
+    }
+}
